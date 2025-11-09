@@ -1,0 +1,25 @@
+{
+    "name": "Marie Davis",
+    "age": 33,
+    "address": {
+        "street": "Vasquez Loaf",
+        "city": "Port Colleenbury",
+        "state": "Louisiana",
+        "zip": "95553"
+    },
+    "contact": {
+        "phone": "+1-619-978-9362",
+        "servicePhone": "800501454"
+    },
+    "birthday": "1992-22-03",
+    "ip": "19.123.214.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Single call stage board everyone although season. Glass yes analysis offer very staff. Black science understand hundred agreement feeling off.",
+        "bio": "Adult account firm. Little interview listen deep. Picture person view than result. Thus identify despite such test."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
