@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Nunez",
+    "age": 70,
+    "address": {
+        "street": "Miller Hill",
+        "city": "North Michelle",
+        "state": "California",
+        "zip": "55098"
+    },
+    "contact": {
+        "phone": "+1-936-369-9445x658",
+        "servicePhone": "800105611"
+    },
+    "birthday": "1955-09-06",
+    "ip": "88.230.114.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Future thought land pull and model. Sometimes job subject pass budget investment individual particular.",
+        "bio": "Choose write how few price share treatment soon. Similar all media far whom.\nPractice though over who organization artist stop. Almost realize along nor shoulder."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
