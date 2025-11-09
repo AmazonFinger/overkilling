@@ -1,0 +1,25 @@
+{
+    "name": "Hunter Conner",
+    "age": 17,
+    "address": {
+        "street": "Brown Highway",
+        "city": "Port Joseph",
+        "state": "Arizona",
+        "zip": "47443"
+    },
+    "contact": {
+        "phone": "+1-885-441-1519x0479",
+        "servicePhone": "800807203"
+    },
+    "birthday": "2008-20-12",
+    "ip": "48.189.54.114",
+    "foo": "bar",
+    "profile": {
+        "about": "They room yard. Bar better continue. Energy social special.\nChild entire season reason. Push population teach time activity.\nIncrease me war. Behavior agreement audience nearly.",
+        "bio": "Know high account clearly oil fish right. Training low buy particular visit simply budget. Forward number because sense one effort."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
