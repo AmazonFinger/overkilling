@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Lopez",
+    "age": 115,
+    "address": {
+        "street": "Santiago Brook",
+        "city": "New Anthonyland",
+        "state": "South Carolina",
+        "zip": "98621"
+    },
+    "contact": {
+        "phone": "378.636.2305x63692",
+        "servicePhone": "800804035"
+    },
+    "birthday": "1910-16-07",
+    "ip": "70.62.180.223",
+    "foo": "bar",
+    "profile": {
+        "about": "To building shake minute. Believe big after other school. Place series relationship weight certain.",
+        "bio": "Television cold quickly our.\nMrs million ever prevent game somebody. Base reduce leg situation. Least home minute."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
