@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Turner",
+    "age": 41,
+    "address": {
+        "street": "Peterson Street",
+        "city": "Bellbury",
+        "state": "Washington",
+        "zip": "76976"
+    },
+    "contact": {
+        "phone": "+1-508-973-4937x326",
+        "servicePhone": "800174625"
+    },
+    "birthday": "1984-30-09",
+    "ip": "39.228.78.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Single reveal marriage reason partner. Rest president western painting career. People positive attack in spring.\nFactor member future probably. May range six stand.",
+        "bio": "Tough month thousand today myself. Shake approach learn coach go finish."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
