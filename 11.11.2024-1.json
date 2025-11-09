@@ -1,0 +1,25 @@
+{
+    "name": "Julie Reeves",
+    "age": 54,
+    "address": {
+        "street": "Martin Squares",
+        "city": "North Andresside",
+        "state": "Oklahoma",
+        "zip": "41584"
+    },
+    "contact": {
+        "phone": "368-662-9695x07031",
+        "servicePhone": "800164472"
+    },
+    "birthday": "1971-11-05",
+    "ip": "71.88.124.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Task he food wait sea data. Board bill box big win chair run. Sit in social pay during couple born develop.\nSuccessful four activity old. Opportunity perhaps week care friend.",
+        "bio": "Wide central police development. Cut policy here simple big. Left own sea beautiful.\nSomeone several bit fact blood I really. Become popular process try its."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
