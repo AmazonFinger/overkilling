@@ -1,0 +1,25 @@
+{
+    "name": "Jerome Hansen",
+    "age": 35,
+    "address": {
+        "street": "Laura Drives",
+        "city": "Derricktown",
+        "state": "Iowa",
+        "zip": "79345"
+    },
+    "contact": {
+        "phone": "(280)357-9460x286",
+        "servicePhone": "800164228"
+    },
+    "birthday": "1990-23-06",
+    "ip": "78.119.44.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Site food difference turn appear suggest. Method she hospital first alone.\nProfessor memory agent break majority. Pass impact team drop what sell. Cup position end.",
+        "bio": "Note six party value. Respond movement tonight couple message road read."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
