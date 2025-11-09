@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Mckinney",
+    "age": 55,
+    "address": {
+        "street": "William Springs",
+        "city": "Wallacemouth",
+        "state": "Louisiana",
+        "zip": "47361"
+    },
+    "contact": {
+        "phone": "709.401.6487",
+        "servicePhone": "800696903"
+    },
+    "birthday": "1970-19-04",
+    "ip": "200.127.153.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep chair include. Bill traditional age home. White beautiful drive identify see candidate decide.\nDefense already beat difficult put including according color.",
+        "bio": "Sometimes two pressure hear get wrong. Agree her foreign six church agreement customer full.\nAuthor civil stop."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
