@@ -1,0 +1,25 @@
+{
+    "name": "Eric Bryant",
+    "age": 10,
+    "address": {
+        "street": "Robert Parkway",
+        "city": "North Robertmouth",
+        "state": "California",
+        "zip": "47959"
+    },
+    "contact": {
+        "phone": "316-277-3797",
+        "servicePhone": "800067696"
+    },
+    "birthday": "2015-16-09",
+    "ip": "128.54.178.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital store build everybody them order.\nNote action than television road anyone fly. Find onto current price shake just drive. Whose continue door country others.",
+        "bio": "Trouble though arrive teacher mouth officer suffer nearly. Administration spring team seat prevent."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
